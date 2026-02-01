@@ -34,25 +34,7 @@ A comprehensive, role-based Task Management System built with React, Vite, and T
 - **Notifications:** [React Toastify](https://fkhadra.github.io/react-toastify/)
 - **Icons:** [Lucide React](https://lucide.dev/)
 
-## ⚙️ Installation & Setup
-
-1.  **Clone the repository:**
-    ```bash
-    git clone <repository-url>
-    cd Employee-task-management-tool
-    ```
-
-2.  **Install dependencies:**
-    ```bash
-    npm install
-    ```
-
-3.  **Run the development server:**
-    ```bash
-    npm run dev
-    ```
-
-4.  **Open in Browser:**
+  **Open in Browser:**
     The application will typically run at `http://localhost:5173`.
 
 ## 📂 Project Structure
@@ -80,22 +62,6 @@ Employee-task-management-tool/
 ├── tailwind.config.js   # Tailwind CSS configuration
 └── vite.config.js       # Vite configuration
 ```
-
-## 📝 Usage Guide
-
-### For Admins
-- Log in with the Admin credentials.
-- Use the dashboard to create new tasks and assign them to employees.
-- **Create Employees:** Use the "Create Employee" button to onboard new users.
-- Monitor the status of all tasks in the "All Tasks" section.
-- Manage teams and employee lists.
-
-### For Employees
-- Log in with your unique Employee credentials.
-- Check the dashboard for new and active tasks.
-- Click "Accept Task" to move a task to the Active state.
-- Mark tasks as "Completed" or "Failed" based on the outcome.
-- View your performance summary in the Profile section.
 
 ## 🤝 Contributing
 1. Fork the repository
